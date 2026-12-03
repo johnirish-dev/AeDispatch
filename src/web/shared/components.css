@@ -396,8 +396,6 @@
 .brand__text strong { color: #134e3a; font-size: 15px; font-weight: 800; line-height: 1.15; }
 .brand__text span { margin-top: 2px; color: var(--muted); font-size: 11px; line-height: 1.2; }
 
-/* The sidebar button, like the one in Gemini: a rounded square at the top right. When the
-   sidebar is closed it hides behind the logo and appears in its place on hover. */
 .rail-toggle {
   position: relative;
   display: grid;
